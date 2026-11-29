@@ -43,7 +43,7 @@ ROOT=$(cd "$(dirname "$0")/.." && pwd)
 OUT=${1:-dist}
 mkdir -p "$OUT"
 OUT=$(cd "$OUT" && pwd)
-GAMES=" ${GAMES:-p5r dread la mk8d wonder acnh fe3h isaac lp lp-pearl ctr dq3 ce p3p} "
+GAMES=" ${GAMES:-p5r dread la mk8d wonder acnh fe3h isaac lp lp-pearl ctr dq3 ce p3p totk} "
 want() { [[ $GAMES == *" $1 "* ]]; }
 if want p5r; then
   : "${P5R_LINUX_SO:?set P5R_LINUX_SO}" "${P5R_ANDROID_SO:?set P5R_ANDROID_SO}"
@@ -83,6 +83,9 @@ if want ce; then
 fi
 if want p3p; then
   : "${P3P_LINUX_SO:?set P3P_LINUX_SO}" "${P3P_ANDROID_SO:?set P3P_ANDROID_SO}"
+fi
+if want totk; then
+  : "${TOTK_LINUX_SO:?set TOTK_LINUX_SO}" "${TOTK_ANDROID_SO:?set TOTK_ANDROID_SO}"
 fi
 PY=${PYTHON:-python3}
 export PYTHONDONTWRITEBYTECODE=1
@@ -193,5 +196,11 @@ if want p3p; then
   pkg Persona3Portable Persona3PortableDS "${P3P_VERSION:-1.0.0}" --min-runtime 19 \
     --module "linux-x86_64=$P3P_LINUX_SO" --module "android-arm64-v8a=$P3P_ANDROID_SO" \
     $(build_ids Persona3Portable)
+fi
+if want totk; then
+  # shellcheck disable=SC2046
+  pkg TearsOfTheKingdom TearsOfTheKingdomDS "${TOTK_VERSION:-1.0.0}" --min-runtime 22 \
+    --module "linux-x86_64=$TOTK_LINUX_SO" --module "android-arm64-v8a=$TOTK_ANDROID_SO" \
+    $(build_ids TearsOfTheKingdom)
 fi
 (cd "$OUT" && sha256sum ./*.dsmod.zip)

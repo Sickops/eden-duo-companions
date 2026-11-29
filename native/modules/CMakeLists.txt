@@ -943,6 +943,17 @@ dsmod_add_module(dsmod-breath-of-the-wild EXCLUDE_FROM_ALL TITLE 01007EF00011E00
     SOURCES 01007EF00011E000.cpp
     EXPORTS eden_dsmod_get_module eden_dsmod_get_extensions)
 target_compile_options(dsmod-breath-of-the-wild PRIVATE -Wall -Wextra -Werror)
+
+# The Legend of Zelda: Tears of the Kingdom 1.0.0-1.2.1 (title 0100F2C0115B6000).
+dsmod_add_module(dsmod-tears-of-the-kingdom EXCLUDE_FROM_ALL TITLE 0100F2C0115B6000
+    SOURCES 0100F2C0115B6000.cpp totk_assets.cpp totk_assets.h
+        totk_data.h totk_extra_data.h totk_boss_data.h totk_korok_hashes.h
+        totk_bonus_data.h totk_icon_aliases.h totk_recipes_data.h totk_regions_fr.h
+        ${WONDER_ZSTD_SOURCES}
+        "${EDEN_SOURCE_ROOT}/externals/bc_decoder/bc_decoder.cpp"
+    EXPORTS eden_dsmod_get_module eden_dsmod_get_extensions eden_dsmod_get_font_extensions
+    INCLUDE_DIRECTORIES "${EDEN_SOURCE_ROOT}/externals/bc_decoder" "${WONDER_ZSTD_LIB}" "${WONDER_ZSTD_LIB}/common")
+target_compile_options(dsmod-tears-of-the-kingdom PRIVATE -Wall -Wextra -Werror)
 if(NOT ANDROID AND BUILD_TESTING)
     # Every botw_*_test.cpp is a standalone executable. A few bridge tests use the real steady
     # clock for 100-250 ms freshness windows and can fail on a heavily loaded host; rerun them alone.

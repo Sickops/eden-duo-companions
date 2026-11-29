@@ -41,6 +41,7 @@ This repository holds the companion source code, packages, documentation and scr
 | 21 | [The Legend of Zelda: Echoes of Wisdom](#the-legend-of-zelda-echoes-of-wisdom) | `01008CF01BAAC000` | 1.1.0 | [.dsmod.zip](https://github.com/igawa6/eden-duo-companions/releases/tag/echoes-of-wisdom-1.0.0) | 🗳️<br><a href="https://ko-fi.com/polls/3rd-Poll-Next-Switch-Game-on-Eden-Duo-C7J128KB48"><img src="https://img.shields.io/badge/Poll_Winner-1ABC9C?style=flat-square&logo=ko-fi&logoColor=white" style="vertical-align: middle;" alt="Poll Winner"></a> |
 | 22 | [Dave the Diver](#dave-the-diver) | `010097F018538000` | 1.0.6.1267 | [.dsmod.zip](https://github.com/igawa6/eden-duo-companions/releases/tag/dave-the-diver-1.0.0) | ⭐<br><a href="https://discord.gg/r6vBWKAqCK"><img src="https://img.shields.io/badge/jadesigns.-5865F2?style=flat-square&logo=discord&logoColor=white" style="vertical-align: middle;" alt="jadesigns."></a> |
 | 23 | [Persona 3 Portable](#persona-3-portable) | `0100DCD01525A000` | 1.0.0 (base game) | [.dsmod.zip](https://github.com/igawa6/eden-duo-companions/releases/tag/persona-3-portable-1.0.0) | ⭐<br><a href="https://github.com/jschroeder1"><img src="https://img.shields.io/badge/jschroeder1-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="jschroeder1"></a> |
+| 24 | [The Legend of Zelda: Tears of the Kingdom](#the-legend-of-zelda-tears-of-the-kingdom) | `0100F2C0115B6000` | 1.0.0 – 1.2.1 | [Build from source](packages/TearsOfTheKingdom/README.md) | ⭐<br><a href="https://ko-fi.com/hyacinthejeandelsickops"><img src="https://img.shields.io/badge/Sickops-F16061?style=flat-square&logo=ko-fi&logoColor=white" style="vertical-align: middle;" alt="Support Sickops on Ko-fi"></a> |
 
 ⭐ Companion contributor. Big thanks for your mods creation!
 
@@ -732,6 +733,32 @@ A bottom-screen version of the camp menu, in blue or pink to match the protagoni
 The companion ships no game art: menus, fonts, portraits and text are read from your own game files.
 
 Requires Eden Duo 1.2.0 or newer. Contributed by [jschroeder1](https://github.com/jschroeder1).
+
+</details>
+
+---
+
+<a id="the-legend-of-zelda-tears-of-the-kingdom"></a>
+
+## The Legend of Zelda: Tears of the Kingdom
+
+⭐ <a href="https://ko-fi.com/hyacinthejeandelsickops"><img src="https://img.shields.io/badge/Sickops-F16061?style=flat-square&logo=ko-fi&logoColor=white" style="vertical-align: middle;" alt="Support Sickops on Ko-fi"></a>
+
+<details>
+<summary>Details and features</summary>
+
+`0100F2C0115B6000` · game versions 1.0.0 – 1.2.1 · companion 1.0.0
+
+Keep the game on the main screen and use the second screen as a live **Purah Pad** designed for 4:3 handhelds (Pocket DS). Requires Eden Duo with `min_runtime: 22` or newer.
+
+- **Tablette (HUD).** Live mini-map centered on Link with `-`/`+` zoom, hearts with quarter-heart and gloom-broken precision, stamina, Zonai battery (`X / 16`), weather forecast, active food buff, Sage vows, Purah Pad abilities, and equipped Weapon/Bow/Shield cards.
+- **Carte (3-Layer Hyrule Map).** Switch between Sky, Surface, and Depths with real-time completion tracking (152 Shrines, 120 Lightroots, 15 Skyview Towers, 900 Koroks, 260 Major Bosses), `"À faire"` / `"Tous"` filter, custom pins (`0/8`), Purah Sensor+, and 1-tap Fast Travel.
+- **Sac (Inventory & Crafting).** Browse all 8 categories (Weapons, Bows, Shields, Armor, Materials, Meals/Elixirs, Zonai Devices, Key Items) with real RomFS icons, equip gear, check Great Fairy upgrade mats and set bonus requirements (`2*`), fuse simulator, and Recipe Grimoire.
+- **Encyclopédie & Journal.** Browse all 509 Compendium entries with missing filter and 1-tap Sensor+, and all 285 Quests across 4 tabs with map pinning.
+
+The companion ships **no game assets**: icons, map tiles, game font, and localized text are decoded at runtime from the player's own game files.
+
+[Full feature list and build instructions](packages/TearsOfTheKingdom/README.md)
 
 </details>
 

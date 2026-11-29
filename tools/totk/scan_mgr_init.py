@@ -1,0 +1,32 @@
+import struct
+sys_path = r'eden-duo-companions/tools/totk'
+import sys; sys.path.insert(0, sys_path)
+from find_mgr_xrefs import disasm_arm64
+
+with open('totk_extracted/main_1.0.0.bin', 'rb') as f:
+    bin_data = f.read()
+
+# Let's search for any instruction that loads from 0x2e63990 or nearby
+# In ARM64, ADRP page is 0x2e63000
+target_page = 0x2e63000
+for pc in range(0, min(len(bin_data), 0x3000000), 4):
+    word = struct.unpack('<I', bin_data[pc:pc+4])[0]
+    if (word & 0x9F000000) == 0x90000000:
+        immlo = (word >> 29) & 0x3
+        immhi = (word >> 5) & 0x7FFFF
+        imm = (immhi << 2) | immlo
+        if imm & (1 << 20): imm -= (1 << 21)
+        page = (pc & ~0xFFF) + (imm << 12)
+        if page == target_page:
+            for j in range(1, 4):
+                next_pc = pc + j * 4
+                nw = struct.unpack('<I', bin_data[next_pc:next_pc+4])[0]
+                s = disasm_arm64(nw, next_pc)
+                if '0x990' in s or '0x99' in s or '0xc60' in s or '0x2e63' in s:
+                    print(f"Match at 0x{pc:07x}: {disasm_arm64(word, pc)} ; {s}")
+                    for k in range(-2, 12):
+                        p = pc + k * 4
+                        w = struct.unpack('<I', bin_data[p:p+4])[0]
+                        print(f"   0x{p:07x}: {disasm_arm64(w, p)}")
+                    print('-'*50)
+                    break
