@@ -54,7 +54,7 @@ This repository holds the companion source code, packages, documentation and scr
 | 34 | [Star Ocean: The Second Story R](#star-ocean-the-second-story-r) | `010065301A2E0000` | 1.1.0 | [.dsmod.zip](https://github.com/igawa6/eden-duo-companions/releases/tag/star-ocean-the-second-story-r-1.0.1) | ⭐<br><a href="https://discord.gg/r6vBWKAqCK"><img src="https://img.shields.io/badge/jadesigns.-5865F2?style=flat-square&logo=discord&logoColor=white" style="vertical-align: middle;" alt="jadesigns."></a> |
 | 35 | [Pokémon Legends: Z-A](#pokemon-legends-za) | `0100F43008C44000` | 2.0.2 | [.dsmod.zip](https://github.com/igawa6/eden-duo-companions/releases/tag/pokemon-legends-z-a-1.1.0) | ⭐<br><a href="https://ko-fi.com/sickops"><img src="https://img.shields.io/badge/Sickops-F16061?style=flat-square&logo=ko-fi&logoColor=white" style="vertical-align: middle;" alt="Support Sickops on Ko-fi"></a><br><a href="https://github.com/ddagent"><img src="https://img.shields.io/badge/ddagent-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="ddagent"></a> |
 | 36 | [FINAL FANTASY RESONANCE](#final-fantasy-resonance) | `0100606026F12000` | 1.0.1 | [.dsmod.zip](https://github.com/igawa6/eden-duo-companions/releases/tag/final-fantasy-resonance-1.0.3) | ⭐<br><a href="https://github.com/danielcamilo1"><img src="https://img.shields.io/badge/danielcamilo1-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="danielcamilo1"></a> |
-| 37 | [The Legend of Zelda: Tears of the Kingdom](#the-legend-of-zelda-tears-of-the-kingdom) | `0100F2C0115B6000` | 1.4.3 | [.dsmod.zip](https://github.com/igawa6/eden-duo-companions/releases/tag/tears-of-the-kingdom-1.0.0) | ⭐<br><a href="https://github.com/aldotms89"><img src="https://img.shields.io/badge/aldotms89-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="aldotms89"></a> |
+| 37 | [The Legend of Zelda: Tears of the Kingdom](#the-legend-of-zelda-tears-of-the-kingdom) | `0100F2C0115B6000` | 1.0.0 – 1.2.1<br>(1.4.3 on v1.0.0) | [.dsmod.zip](https://github.com/igawa6/eden-duo-companions/releases/tag/tears-of-the-kingdom-1.1.0) | ⭐<br><a href="https://ko-fi.com/sickops"><img src="https://img.shields.io/badge/Sickops-F16061?style=flat-square&logo=ko-fi&logoColor=white" style="vertical-align: middle;" alt="Support Sickops on Ko-fi"></a><br><a href="https://github.com/aldotms89"><img src="https://img.shields.io/badge/aldotms89-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="aldotms89"></a> |
 | 38 | [Digimon Story Time Stranger](#digimon-story-time-stranger) | `010062E01FE0C000` | 1.2.2 | [.dsmod.zip](https://github.com/igawa6/eden-duo-companions/releases/tag/digimon-story-time-stranger-1.0.0) | ⭐<br><a href="https://github.com/TorchicIsla"><img src="https://img.shields.io/badge/TorchicIsla-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="TorchicIsla"></a> |
 | 39 | [Pokémon Legends: Arceus](#pokemon-legends-arceus) | `01001F5010DFA000` | 1.1.1 | [.dsmod.zip](https://github.com/igawa6/eden-duo-companions/releases/tag/pokemon-legends-arceus-1.0.0) | 🗳️<br><a href="https://ko-fi.com/polls/5th-Poll-Next-Switch-Game-on-Eden-Duo-Y2S729BJ48"><img src="https://img.shields.io/badge/Poll_Winner-1ABC9C?style=flat-square&logo=ko-fi&logoColor=white" style="vertical-align: middle;" alt="Poll Winner"></a> |
 | 40 | [Xenoblade Chronicles X: Definitive Edition](#xenoblade-chronicles-x-definitive-edition) | `0100453019AA8000` | 1.0.2 | [.dsmod.zip](https://github.com/igawa6/eden-duo-companions/releases/tag/xenoblade-chronicles-x-definitive-edition-1.0.0) | 🥇<br><a href="https://ko-fi.com/Q5X32A9KIV"><img src="https://img.shields.io/badge/Pokemonlover-F16061?style=flat-square&logo=ko-fi&logoColor=white" style="vertical-align: middle;" alt="Pokemonlover"></a> |
@@ -1194,29 +1194,29 @@ Contributed by [danielcamilo1](https://github.com/danielcamilo1). Code: GPL-3.0-
 
 ## The Legend of Zelda: Tears of the Kingdom
 
-⭐ <a href="https://github.com/aldotms89"><img src="https://img.shields.io/badge/aldotms89-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="aldotms89"></a>
+⭐ <a href="https://ko-fi.com/sickops"><img src="https://img.shields.io/badge/Sickops-F16061?style=flat-square&logo=ko-fi&logoColor=white" style="vertical-align: middle;" alt="Support Sickops on Ko-fi"></a> <a href="https://github.com/aldotms89"><img src="https://img.shields.io/badge/aldotms89-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="aldotms89"></a>
 
 <details>
 <summary>Screenshots and details</summary>
 
-`0100F2C0115B6000` · game version 1.4.3 (update v720896) · companion 1.0.0 · runtime 22
+`0100F2C0115B6000` · game versions **1.0.0 – 1.2.1** · companion **1.1.0** · runtime 22 (for **1.4.3**, see [v1.0.0 by aldotms89](https://github.com/igawa6/eden-duo-companions/releases/tag/tears-of-the-kingdom-1.0.0))
 
-| Status | Map | Items |
+| Tablette (HUD) | Carte (3 Layers) | Sac (Pouch) |
 |:---:|:---:|:---:|
-| <img src="screenshots/tears-of-the-kingdom/status.png" width="300" alt="The Legend of Zelda: Tears of the Kingdom: Status"> | <img src="screenshots/tears-of-the-kingdom/map.png" width="300" alt="The Legend of Zelda: Tears of the Kingdom: Map"> | <img src="screenshots/tears-of-the-kingdom/items.png" width="300" alt="The Legend of Zelda: Tears of the Kingdom: Items"> |
+| <img src="screenshots/tears-of-the-kingdom/01-tablette.png" width="300" alt="The Legend of Zelda: Tears of the Kingdom: Tablette HUD"> | <img src="screenshots/tears-of-the-kingdom/02-carte.png" width="300" alt="The Legend of Zelda: Tears of the Kingdom: Map"> | <img src="screenshots/tears-of-the-kingdom/03-sac.png" width="300" alt="The Legend of Zelda: Tears of the Kingdom: Inventory"> |
 
-A read-only second screen in the game's own look. It reads the running game and never changes it.
+| Encyclopédie | Journal |
+|:---:|:---:|
+| <img src="screenshots/tears-of-the-kingdom/04-encyclopedie.png" width="300" alt="The Legend of Zelda: Tears of the Kingdom: Compendium"> | <img src="screenshots/tears-of-the-kingdom/05-journal.png" width="300" alt="The Legend of Zelda: Tears of the Kingdom: Adventure Log"> |
 
-- **Status.** The place (Sky, Surface or Depths) and Link's position, rupees and poes, hearts as heart icons in quarters (bonus hearts yellow, gloom hearts purple), stamina wheels, battery, the equipped weapon, bow, shield and armor with icons and in-game names, the active ability and the five sages with their cooldowns.
-- **Map.** The game's own Sky, Surface and Depths maps, with Link's marker and heading. Drag and pinch; Center returns to Link; the layer follows you or you pick one.
-- **Items.** The eight pouch tabs, an icon grid with durability or count, and the game's own name and description for the selected item.
-- **Info.** Diagnostics: build match, the game-data tables, the player actor and the raw values.
-- **Art pack.** The font, UI sprites, item icons, item names and descriptions (in the language you choose, English by default) and the maps are not part of the package. `tools/totk/make_art.py` makes them from your own dumped RomFS and you put them in the game's `user:` folder (steps in the package README), so they survive reinstalling the companion and work in Eden Duo and Peanuts Native. Without them the companion still runs with a built-in font and no pictures.
-- **Limits.** Game version 1.4.3 only (main build `277178B7DBA1B6D4…`); on another build every page says "Requires game version 1.4.3". Stamina shows capacity, not the current value. No item actions. Item names are the game's own, in the language of the art pack.
+An interactive **Purah Pad** second screen designed for 4:3 handhelds (tested on Pocket DS with Eden Duo). Icons, map tiles, game font, and localized text are decoded at runtime directly from the player's own RomFS — no external art pack required.
 
-Tested on Peanuts Native on an AYN Thor; not yet verified on Eden Duo. Parts of the reader are ported from [TotK Native](https://github.com/AurelioB/totk-android) (MIT, see `packages/TearsOfTheKingdom/dualscreen/NOTICE-TotKNative.txt`).
+- **Tablette (HUD).** Live mini-map centered on Link with `-`/`+` zoom, hearts with quarter-heart and gloom-broken precision (+ yellow bonus hearts), stamina wheel, Zonai battery (`X / 16`), weather forecast, active food buff, Sage Vow toggles, 1-tap Purah Pad abilities, and equipped Weapon/Bow/Shield cards with Fuse info and durability gauges.
+- **Carte (3-Layer Hyrule Map).** Switch between Sky, Surface, and Depths with real-time completion tracking (152 Shrines, 120 Lightroots, 15 Skyview Towers, 900 Koroks, 260 Major Bosses), `"À faire"` / `"Tous"` filter, custom pins (`0/8`), Purah Sensor+, and 1-tap Fast Travel.
+- **Sac (Inventory & Crafting).** Browse all 8 pouch categories (Weapons, Bows, Shields, Armor, Materials, Meals/Elixirs, Zonai Devices, Key Items) with real RomFS icons, equip gear, save custom outfit sets, inspect Great Fairy upgrade materials & set bonus requirements (`2*`), simulate weapon fusions, hold/fuse items, and browse the Recipe Grimoire.
+- **Encyclopédie & Journal.** Track all 509 Compendium entries with missing/acquired filters and 1-tap Sensor+, and all 285 Quests across 4 categories with map pinning.
 
-Contributed by [aldotms89](https://github.com/aldotms89). Code: GPL-3.0-or-later, with the MIT-licensed parts noted above.
+Companion 1.1.0 (Purah Pad Edition) contributed by [Sickops](https://ko-fi.com/sickops). Original 1.0.0 read-only companion (game version 1.4.3) by [aldotms89](https://github.com/aldotms89), with parts of the reader ported from [TotK Native](https://github.com/AurelioB/totk-android) (MIT).
 
 </details>
 

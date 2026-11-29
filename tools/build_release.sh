@@ -247,10 +247,11 @@ if want ffr; then
     --build-id 84E182F72EE1DA4F477804BD05B54C1500000000000000000000000000000000
 fi
 if want totk; then
-  # Game version 1.4.3 (main build 277178B7DBA1B6D4...); the art pack is the player's own (user:art), not in the package.
-  pkg TearsOfTheKingdom TearsOfTheKingdom "${TOTK_VERSION:-1.0.0}" --min-runtime 22 \
+  # Game versions 1.0.0-1.2.1 (Purah Pad companion 1.1.0); 1.4.3 remains available on tears-of-the-kingdom-1.0.0.
+  # shellcheck disable=SC2046
+  pkg TearsOfTheKingdom TearsOfTheKingdom "${TOTK_VERSION:-1.1.0}" --min-runtime 22 \
     --module "linux-x86_64=$TOTK_LINUX_SO" --module "android-arm64-v8a=$TOTK_ANDROID_SO" \
-    --build-id 277178B7DBA1B6D4
+    $(build_ids TearsOfTheKingdom)
 fi
 if want dsts; then
   # Update 1.2.2 (main build 135C83CDEA06AEC2); other builds are refused and the pages say so.

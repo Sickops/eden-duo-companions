@@ -1629,13 +1629,19 @@ endif()
 # The Legend of Zelda: Tears of the Kingdom 1.4.3 (v720896): read-only status, map, items. Reads the GameData
 # manager and the player actor; art, font and text come from an art pack the player builds from their own game
 # (tools/totk/make_art.py), nothing is decoded in the module. Test: no game files needed.
+# The Legend of Zelda: Tears of the Kingdom 1.0.0-1.2.1 (title 0100F2C0115B6000): Purah Pad companion.
+# Icons, map tiles, game font and localized text are decoded at runtime from the player's own RomFS.
 dsmod_add_module(dsmod-totk EXCLUDE_FROM_ALL
     TITLE 0100F2C0115B6000
-    SOURCES 0100F2C0115B6000.cpp totk_gamedata.h
-    EXPORTS eden_dsmod_get_module)
-if(BUILD_TESTING AND NOT ANDROID)
-    dsmod_add_test(dsmod-totk KEEP_ASSERTS SOURCES 0100F2C0115B6000_test.cpp 0100F2C0115B6000.cpp)
-endif()
+    SOURCES 0100F2C0115B6000.cpp totk_assets.cpp totk_assets.h
+        totk_bonus_data.h totk_boss_data.h totk_bridge.h totk_combat_data.h
+        totk_data.h totk_extra_data.h totk_i18n.h totk_icon_aliases.h
+        totk_korok_hashes.h totk_msbt.h totk_quest_coords.h
+        totk_recipes.h totk_recipes_catalog.h totk_warp_unlock.h
+        ${WONDER_ZSTD_SOURCES}
+        "${EDEN_SOURCE_ROOT}/externals/bc_decoder/bc_decoder.cpp"
+    EXPORTS eden_dsmod_get_module eden_dsmod_get_extensions eden_dsmod_get_font_extensions
+    INCLUDE_DIRECTORIES "${EDEN_SOURCE_ROOT}/externals/bc_decoder" "${WONDER_ZSTD_LIB}" "${WONDER_ZSTD_LIB}/common")
 
 # Digimon Story Time Stranger 1.2.2 (build 135C83CDEA06AEC2): the Time Stranger Field Guide. Game pictures,
 # the game's menu font, game text and the guide's game data (prices, item descriptions, chests, wild Digimon,
