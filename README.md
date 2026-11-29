@@ -1205,9 +1205,13 @@ Contributed by [danielcamilo1](https://github.com/danielcamilo1). Code: GPL-3.0-
 |:---:|:---:|:---:|
 | <img src="screenshots/tears-of-the-kingdom/01-tablette.png" width="300" alt="The Legend of Zelda: Tears of the Kingdom: Tablette HUD"> | <img src="screenshots/tears-of-the-kingdom/02-carte.png" width="300" alt="The Legend of Zelda: Tears of the Kingdom: Map"> | <img src="screenshots/tears-of-the-kingdom/03-sac.png" width="300" alt="The Legend of Zelda: Tears of the Kingdom: Inventory"> |
 
-| Encyclopédie | Journal |
+| Encyclopédie | Journal | Sets d'armures |
+|:---:|:---:|:---:|
+| <img src="screenshots/tears-of-the-kingdom/04-encyclopedie.png" width="300" alt="The Legend of Zelda: Tears of the Kingdom: Compendium"> | <img src="screenshots/tears-of-the-kingdom/05-journal.png" width="300" alt="The Legend of Zelda: Tears of the Kingdom: Adventure Log"> | <img src="screenshots/tears-of-the-kingdom/06-sets-armures.png" width="300" alt="The Legend of Zelda: Tears of the Kingdom: Armor Sets"> |
+
+| Grimoire | Simulateur d'amalgame |
 |:---:|:---:|
-| <img src="screenshots/tears-of-the-kingdom/04-encyclopedie.png" width="300" alt="The Legend of Zelda: Tears of the Kingdom: Compendium"> | <img src="screenshots/tears-of-the-kingdom/05-journal.png" width="300" alt="The Legend of Zelda: Tears of the Kingdom: Adventure Log"> |
+| <img src="screenshots/tears-of-the-kingdom/07-grimoire.png" width="300" alt="The Legend of Zelda: Tears of the Kingdom: Recipe Grimoire"> | <img src="screenshots/tears-of-the-kingdom/08-amalgame.png" width="300" alt="The Legend of Zelda: Tears of the Kingdom: Fuse Simulator"> |
 
 An interactive **Purah Pad** second screen designed for 4:3 handhelds (tested on Pocket DS with Eden Duo). Icons, map tiles, game font, and localized text are decoded at runtime directly from the player's own RomFS — no external art pack required.
 
