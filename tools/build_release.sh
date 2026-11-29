@@ -247,9 +247,9 @@ if want ffr; then
     --build-id 84E182F72EE1DA4F477804BD05B54C1500000000000000000000000000000000
 fi
 if want totk; then
-  # Game versions 1.0.0-1.2.1 (Purah Pad companion 1.1.0); 1.4.3 remains available on tears-of-the-kingdom-1.0.0.
+  # Game versions 1.0.0-1.2.1 (Purah Pad companion 2.0.0); 1.4.3 remains available on tears-of-the-kingdom-1.0.0.
   # shellcheck disable=SC2046
-  pkg TearsOfTheKingdom TearsOfTheKingdom "${TOTK_VERSION:-1.1.0}" --min-runtime 22 \
+  pkg TearsOfTheKingdom TearsOfTheKingdom "${TOTK_VERSION:-2.0.0}" --min-runtime 22 \
     --module "linux-x86_64=$TOTK_LINUX_SO" --module "android-arm64-v8a=$TOTK_ANDROID_SO" \
     $(build_ids TearsOfTheKingdom)
 fi

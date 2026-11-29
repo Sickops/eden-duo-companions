@@ -1,7 +1,7 @@
 # The Legend of Zelda: Tears of the Kingdom companion
 
 Title `0100F2C0115B6000`, supported game versions **1.0.0 – 1.2.1** (`082CE09B06E33A12`, `D5AD6AC71EF53E3E`, `B424BE150A8E7D78`, `9A10ED9435C06733`, `6F32C68DD3BC7D77`, `9B4E43650501A4D4`).
-Companion 1.1.0 for Eden Duo (`min_runtime: 22` or newer). For game version **1.4.3**, see the [1.0.0 release by aldotms89](https://github.com/igawa6/eden-duo-companions/releases/tag/tears-of-the-kingdom-1.0.0).
+Companion 2.0.0 (Interactive Purah Pad Edition) for Eden Duo (`min_runtime: 22` or newer). For the read-only **1.0.0** companion (game version **1.4.3**), see the [tears-of-the-kingdom-1.0.0 release by aldotms89](https://github.com/igawa6/eden-duo-companions/releases/tag/tears-of-the-kingdom-1.0.0).
 
 The Purah Pad moves to the second screen: equip gear, fuse materials, browse all 3 map layers, track shrines/koroks/bosses/quests/compendium, simulate upgrades, and fast-travel without interrupting gameplay.
 
